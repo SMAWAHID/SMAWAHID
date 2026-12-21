@@ -81,6 +81,18 @@ The participant types a goal, an LLM picks which widgets answer it (never the nu
 - **SwiftDrop**: logistics platform on a 3NF PostgreSQL schema with PL/pgSQL triggers and `SELECT FOR UPDATE NOWAIT` locking. FastAPI · React
 </details>
 
+<img src="assets/title-til.svg" height="40" alt="> cat ~/til"/>
+
+<!-- til starts -->
+- [`trap ... EXIT` in a pasted block fires at logout, not at the end of the block](https://github.com/SMAWAHID/til/blob/main/bash/trap-exit-fires-at-logout-in-ssh.md) <sub>2026-12-21</sub>
+- [Check file access as the user that will use it](https://github.com/SMAWAHID/til/blob/main/linux/check-file-access-as-the-owning-user.md) <sub>2026-12-21</sub>
+- [Stop `apt-get install` from restarting services on its own](https://github.com/SMAWAHID/til/blob/main/linux/needrestart-list-only.md) <sub>2026-12-21</sub>
+- [Pick a UID nothing uses when adding a service user](https://github.com/SMAWAHID/til/blob/main/linux/pick-an-unused-uid-for-new-service-users.md) <sub>2026-12-21</sub>
+- [`pm2 save` can drop other people's apps](https://github.com/SMAWAHID/til/blob/main/pm2/pm2-save-can-drop-other-apps.md) <sub>2026-12-21</sub>
+<!-- til ends -->
+
+More in [SMAWAHID/til](https://github.com/SMAWAHID/til).
+
 <img src="assets/title-activity.svg" height="40" alt="> git log --graph"/>
 
 <picture>
