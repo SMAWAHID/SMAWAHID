@@ -1,237 +1,96 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Syed%20Mawahid&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=DevOps%20Engineer%20%7C%20AI%20Builder%20%7C%20Full-Stack%20Developer&descAlignY=52&descSize=16" width="100%" alt="Header waving background"/>
+<img src="assets/header.svg" width="100%" alt="Server boot log ending in: Syed Mawahid, DevOps Engineer, AI in production"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=7DF9FF&center=true&vCenter=true&random=false&width=620&lines=Building+things+that+actually+work.;React+%E2%80%A2+FastAPI+%E2%80%A2+ASP.NET+Core+%E2%80%A2+Node.js;AI+%2B+Automation+%2B+Scalable+Systems;Shipping+real-world+AI+projects+%F0%9F%9A%80)](https://git.io/typing-svg)
-
-<br/>
-
-[![Profile Views](https://komarev.com/ghpvc/?username=SMAWAHID&style=for-the-badge&color=0d1117&labelColor=7df9ff&label=PROFILE+VIEWS)](https://github.com/SMAWAHID)
-[![GitHub followers](https://img.shields.io/github/followers/SMAWAHID?style=for-the-badge&color=0d1117&labelColor=7df9ff&label=FOLLOWERS&logo=github)](https://github.com/SMAWAHID?tab=followers)
-[![GitHub stars](https://img.shields.io/github/stars/SMAWAHID?style=for-the-badge&color=0d1117&labelColor=7df9ff&label=TOTAL+STARS&logo=github)](https://github.com/SMAWAHID)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Syed_Mawahid-7df9ff?style=for-the-badge&logo=linkedin&labelColor=161b22)](https://www.linkedin.com/in/syed-mawahid-hussain-ab951b180/)
+[![Muster](https://img.shields.io/badge/Muster-pre--deploy_checks-7df9ff?style=for-the-badge&labelColor=161b22)](https://muster.thebotss.com)
+[![Followers](https://img.shields.io/github/followers/SMAWAHID?style=for-the-badge&color=7df9ff&labelColor=161b22&logo=github&label=followers)](https://github.com/SMAWAHID?tab=followers)
 
 </div>
 
-<br/>
-
----
-
-<div align="center">
-
-### `> whoami`
-
-</div>
+<img src="assets/title-whoami.svg" height="40" alt="> whoami"/>
 
 ```ts
-const Mawahid = {
-  role      : "Full-Stack Developer & AI Systems Builder",
-  location  : "Pakistan 🇵🇰",
-  stack     : ["Python", "TypeScript", "FastAPI", "React", "Node.js", "C#"],
-  learning  : ["MCP Servers", "Kubernetes", "Terraform", "Agentic AI"],
-  building  : "Real-world AI & Multi-Agent DevOps tools",
-  interests : ["Automation", "Scalable Systems", "Developer Tools"],
-  openTo    : "Internships · Freelance · Collaboration",
+const syed = {
+  role     : "DevOps Engineer at The Botss (since Jan 2026)",
+  study    : "CS student, Pakistan",
+  dayToDay : ["deploys", "shared production servers", "Docker", "Caddy", "Nginx", "pm2", "AWS"],
+  building : ["Muster", "blast-guard", "a Roman Urdu LLM benchmark"],
+  believes : "A green deploy means the code shipped, not that the app works.",
 };
-
 ```
 
-<div align="center">
+<img src="assets/title-stack.svg" height="40" alt="> systemctl status stack"/>
 
-* 🔭  Building **AI-powered full-stack applications** end to end
-* 🧠  Exploring **LLMs, embeddings & intelligent automation**
-* ⚙️  Obsessed with **clean architecture** and scalable system design
-* 🌱  Leveling up in **cloud deployment & DevOps infrastructure**
-* 🤝  Open to **internships, freelance & ambitious collaborations**
+<img src="assets/stack.svg" width="100%" alt="Stack. Ops: Linux, Docker, Caddy, Nginx, pm2, GitHub Actions, AWS. Code: TypeScript, Python, Node.js, FastAPI, Next.js, React. Data and AI: PostgreSQL, DuckDB, Gemini, Claude, MCP."/>
 
-</div>
+<img src="assets/title-building.svg" height="40" alt="> now_building"/>
 
----
+<img src="assets/pipeline.svg" width="100%" alt="Now building: Muster, blast-guard, reboot-doctor, Roman Urdu benchmark"/>
 
-<div align="center">
+<img src="assets/title-projects.svg" height="40" alt="> ls ./projects"/>
 
-### `> tech_stack --list`
-
-**Languages**
-
-
-
-
-**Frontend**
-
-
-
-
-**Backend & APIs**
-
-
-
-
-**Database, Cloud & DevOps**
-
-
-
-
-**Tools & Workflow**
-
-
-
-
-</div>
-
----
-
-<div align="center">
-
-### `> git stats --verbose`
-
-
-
-
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=SMAWAHID&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=7df9ff&line=7df9ff&point=ffffff&area=true&area_color=7df9ff" width="100%" alt="GitHub Activity Graph"/>
-
-</div>
-
----
-
-<div align="center">
-
-### `> ls -la ./projects`
-
-</div>
-
-<table align="center">
+<table>
 <tr>
-<td width="50%" valign="top">
-
-### 🔍 AI DevOps Investigator
-
-> *Agentic AI assistant for DevOps incident analysis*
-
-**Stack:** `Next.js` `TypeScript` `Groq` `MCP Server`
-
-* 🤖 Multi-agent monorepo: agent / frontend / MCP server
-* ⚡ Groq-powered LLM backend for sub-second inference
-* 🔧 Automated root-cause analysis for system events
-* 🧩 Custom MCP server with tool-use integration
-
-</td>
-<td width="50%" valign="top">
-
-### 🤖 Align-AI
-
-> *Semantic Resume Matcher bridging talent & ATS*
-
-**Stack:** `Next.js 15` `FastAPI` `PostgreSQL` `Gemini API`
-
-* 🧠 Hybrid scoring: cosine similarity + TF-weighted keywords
-* 📄 ATS-optimized resume generation pipeline
-* 🆓 Free-tier fallback via Jina AI + Groq (llama-3.3-70b)
-* ✨ SVG animations & polished full-stack UI
-
-</td>
+<td width="50%"><a href="https://muster.thebotss.com"><img src="assets/card-muster.svg" width="100%" alt="Muster: checks your real server before traffic moves"/></a></td>
+<td width="50%"><a href="https://github.com/SMAWAHID/blast-guard"><img src="assets/card-blast-guard.svg" width="100%" alt="blast-guard: stops coding agents running pm2 kill-class commands"/></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-### 🏋️ LiftOps
-
-> *Operations & management platform*
-
-**Stack:** `React` `Node.js` `PostgreSQL`
-
-* 📦 End-to-end operations workflow management
-* 📊 Dashboard with real-time data views
-* 🔐 Auth & role-based access control
-* ⚙️ RESTful API with clean service architecture
-
-</td>
-<td width="50%" valign="top">
-
-### 🧠 RAG Pipeline
-
-> *Retrieval-Augmented Generation from scratch*
-
-**Stack:** `Python` `LangChain` `FAISS` `OpenAI`
-
-* 📚 Document ingestion & vector embedding pipeline
-* 🔍 Semantic search with FAISS similarity index
-* 💬 Context-aware LLM responses over custom data
-* 🛠️ Modular architecture for plug-and-play data sources
-
-</td>
+<td><a href="https://github.com/SMAWAHID/P2P-Swarm-CN"><img src="assets/card-p2p.svg" width="100%" alt="P2P swarm vs client-server on Mininet"/></a></td>
+<td><a href="https://adaptiq-preview.vercel.app"><img src="assets/card-adaptiq.svg" width="100%" alt="AdaptIQ: adaptive analytics UI for an HCI study"/></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-### ☁️ Serverless CI/CD
-
-> *Automated serverless deployment pipeline*
-
-**Stack:** `AWS Lambda` `GitHub Actions` `Node.js`
-
-* 🚀 Fully automated build → test → deploy pipeline
-* ☁️ Serverless-first architecture on AWS
-* 🔄 GitHub Actions workflow with environment stages
-* 📦 Infrastructure-as-code deployment scripts
-
-</td>
-<td width="50%" valign="top">
-
-### 💳 Wallet Payment System
-
-> *Digital wallet & transaction management system*
-
-**Stack:** `ASP.NET Core` `C#` `SQL Server`
-
-* 💰 Peer-to-peer transfer & balance management
-* 🔐 Secure transaction validation & audit trail
-* 📊 Account history with filtering & reporting
-* 🏗️ Clean layered architecture with service pattern
-
-</td>
+<td><a href="https://github.com/SMAWAHID/Align-AI"><img src="assets/card-align.svg" width="100%" alt="Align-AI: semantic resume matcher"/></a></td>
+<td><a href="https://github.com/SMAWAHID/AI-Devops-Investigator"><img src="assets/card-investigator.svg" width="100%" alt="AI DevOps Investigator"/></a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/SMAWAHID/Swiftdrop"><img src="assets/card-swiftdrop.svg" width="100%" alt="SwiftDrop: last-mile logistics"/></a></td>
+<td></td>
 </tr>
 </table>
 
----
+<details>
+<summary><b>Muster</b>: pre-deploy checks on the real server</summary>
 
-<div align="center">
+A small agent runs on the server you are deploying to and checks what CI can't: can that host reach the database, is every env key set (names only, never values), are migrations at head. It fixes only things from a short list you turned on, and only after you approve. [muster.thebotss.com](https://muster.thebotss.com)
+</details>
 
-<img src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="360px" alt="coding"/>
+<details>
+<summary><b>blast-guard</b>: a seatbelt for coding agents on shared servers</summary>
 
-*"Code is just logic wearing a creative suit."*
+Rates each shell command allow / ask / deny by blast radius and suggests a narrower one (`pm2 stop all` becomes `pm2 stop <name>`). Hooks into Claude Code and Cursor. No account, no network, no config. **TypeScript**
+</details>
 
-</div>
+<details>
+<summary><b>P2P Swarm vs Client-Server</b>: Computer Networks project</summary>
 
----
+BitTorrent-style distribution in Python: HTTP tracker, a custom binary peer protocol over TCP, SHA-256 per 256 KiB piece, rarest-first with endgame mode. Compared with a client-server baseline on a Mininet topology with two routers and `tc` shaping, plotted against the Kurose & Ross lower bounds. Includes pcaps and a Wireshark Lua dissector. **Python · Mininet · Flask**
+</details>
 
-<div align="center">
+<details>
+<summary><b>AdaptIQ</b>: HCI study prototype</summary>
 
-### `> contribution_snake --animate`
+The participant types a goal, an LLM picks which widgets answer it (never the numbers), and DuckDB computes every number. A Wizard-of-Oz console fires adaptations while a cognitive load index is logged. [Live prototype](https://adaptiq-preview.vercel.app). **Python · DuckDB · Gemini**
+</details>
+
+<details>
+<summary><b>Align-AI</b>, <b>AI DevOps Investigator</b>, <b>SwiftDrop</b></summary>
+
+- **Align-AI**: resume to job description matching with Gemini embeddings, hybrid scoring and ATS resume generation. Next.js 15 · FastAPI
+- **AI DevOps Investigator**: Next.js frontend, agent service and MCP server that investigate 500s, crashes, slow queries and failed deploys. TypeScript · Claude API
+- **SwiftDrop**: logistics platform on a 3NF PostgreSQL schema with PL/pgSQL triggers and `SELECT FOR UPDATE NOWAIT` locking. FastAPI · React
+</details>
+
+<img src="assets/title-activity.svg" height="40" alt="> git log --graph"/>
 
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SMAWAHID/SMAWAHID/output/github-contribution-grid-snake-dark.svg"/>
 <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SMAWAHID/SMAWAHID/output/github-contribution-grid-snake.svg"/>
-<img alt="contribution snake animation" src="https://raw.githubusercontent.com/SMAWAHID/SMAWAHID/output/github-contribution-grid-snake.svg"/>
+<img alt="Contribution snake animation" src="https://raw.githubusercontent.com/SMAWAHID/SMAWAHID/output/github-contribution-grid-snake.svg"/>
 </picture>
 
-</div>
+<img src="assets/title-contact.svg" height="40" alt="> ssh syed@connect"/>
 
----
+Open to DevOps and AI infrastructure work, and to collaborators on the open-source tools. The fastest way to reach me is [LinkedIn](https://www.linkedin.com/in/syed-mawahid-hussain-ab951b180/).
 
-<div align="center">
-
-### `> connect --open-to-work`
-
-*Let's build something that matters.*
-
-```
-📬  Open to: Internships · Freelance Projects · Open Source · Full-time Roles
-
-```
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%" alt="Footer waving background"/>
-
-</div>
-
-```
+<img src="assets/footer.svg" width="100%" alt="exit. Connection closed. Thanks for reading."/>
