@@ -82,6 +82,11 @@ The participant types a goal, an LLM picks which widgets answer it (never the nu
 - **SwiftDrop**: logistics platform on a 3NF PostgreSQL schema with PL/pgSQL triggers and `SELECT FOR UPDATE NOWAIT` locking. FastAPI · React
 </details>
 
+<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SMAWAHID/SMAWAHID/main/assets/title-writing-light.svg"/><img src="assets/title-writing.svg" height="40" alt="> curl ~/writing/rss.xml"/></picture>
+
+<!-- writing starts -->
+<!-- writing ends -->
+
 <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SMAWAHID/SMAWAHID/main/assets/title-til-light.svg"/><img src="assets/title-til.svg" height="40" alt="> cat ~/til"/></picture>
 
 <!-- til starts -->

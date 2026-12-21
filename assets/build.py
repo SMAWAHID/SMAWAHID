@@ -137,7 +137,7 @@ def cards():
 def titles():
     for key, cmd, col in [("whoami", "whoami", "#7df9ff"), ("stack", "systemctl status stack", "#3fb950"),
                           ("building", "now_building", "#ffa657"), ("projects", "ls ./projects", "#d2a8ff"),
-                          ("activity", "git log --graph", "#79c0ff"), ("til", "cat ~/til", "#3fb950"), ("contact", "ssh syed@connect", "#7df9ff")]:
+                          ("activity", "git log --graph", "#79c0ff"), ("til", "cat ~/til", "#3fb950"), ("writing", "curl ~/writing/rss.xml", "#ffa657"), ("contact", "ssh syed@connect", "#7df9ff")]:
         n = len(cmd)
         w = 60 + n * 11
         css = (".t{animation:fade .6s ease both}@keyframes fade{from{opacity:0}}"
