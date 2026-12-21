@@ -6,6 +6,7 @@ and stops for viewers who ask for reduced motion.
 """
 from pathlib import Path
 from html import escape
+import re
 
 OUT = Path(__file__).parent
 BG = "#0d1117"
@@ -19,8 +20,17 @@ def svg(w, h, body, css, label):
             f'<style>text{{{FONT}}}{css}{CALM}</style>{body}</svg>')
 
 
+LIGHT = {"#0d1117": "#ffffff", "#161b22": "#f6f8fa", "#30363d": "#d0d7de", "#e6edf3": "#1f2328",
+         "#ffffff": "#1f2328", "#8b949e": "#59636e", "#7df9ff": "#0a7ea4", "#3fb950": "#1a7f37",
+         "#d2a8ff": "#8250df", "#ffa657": "#bc4c00", "#ff7b72": "#cf222e", "#79c0ff": "#0969da",
+         "#f2cc60": "#9a6700"}
+
+
 def write(name, text):
+    """Writes the dark SVG and a light twin (same file name with -light)."""
     (OUT / name).write_text(text, encoding="utf-8")
+    light = re.sub("|".join(LIGHT), lambda m: LIGHT[m[0]], text)
+    (OUT / name.replace(".svg", "-light.svg")).write_text(light, encoding="utf-8")
 
 
 # 1. Header: a server boot log, then the name
@@ -37,15 +47,15 @@ def header():
             '<defs><radialGradient id="g" cx="85%" cy="10%" r="80%"><stop offset="0" stop-color="#7df9ff"/>'
             '<stop offset="1" stop-color="#0d1117" stop-opacity="0"/></radialGradient></defs>']
     css = ".l{opacity:0;animation:in .3s ease forwards}.n{opacity:0;animation:in .6s ease forwards 2.4s}" \
-          ".s{opacity:0;animation:in .6s ease forwards 2.9s}.c{animation:blink 1s steps(1) infinite}" \
-          "@keyframes in{to{opacity:1}}@keyframes blink{50%{opacity:0}}"
+          ".s{opacity:0;animation:in .6s ease forwards 2.9s}.c{animation:blink 1.1s cubic-bezier(.65,0,.35,1) infinite;filter:drop-shadow(0 0 4px #7df9ff)}" \
+          "@keyframes in{to{opacity:1}}@keyframes blink{0%,40%{opacity:1}55%,85%{opacity:.08}100%{opacity:1}}"
     for i, (tag, msg, col) in enumerate(lines):
         y = 40 + i * 24
         body.append(f'<g class="l" style="animation-delay:{i*0.4:.1f}s"><text x="32" y="{y}" fill="{col}" font-size="14">{tag}</text>'
                     f'<text x="120" y="{y}" fill="#8b949e" font-size="14">{escape(msg)}</text></g>')
     body.append('<text class="n" x="32" y="218" fill="#ffffff" font-size="46" font-weight="700">Syed Mawahid</text>')
     body.append('<text class="s" x="34" y="256" fill="#7df9ff" font-size="18">DevOps Engineer · AI in production</text>')
-    body.append('<rect class="c" x="410" y="242" width="10" height="18" fill="#7df9ff"/>')
+    body.append('<rect class="c" x="410" y="243" width="9" height="18" rx="1.5" fill="#7df9ff"/>')
     write("header.svg", svg(900, 300, "".join(body), css, "Syed Mawahid, DevOps Engineer, AI in production"))
 
 
@@ -130,10 +140,12 @@ def titles():
                           ("activity", "git log --graph", "#79c0ff"), ("til", "cat ~/til", "#3fb950"), ("contact", "ssh syed@connect", "#7df9ff")]:
         n = len(cmd)
         w = 60 + n * 11
-        css = ".t{animation:fade .6s ease both}@keyframes fade{from{opacity:0}}.c{animation:b 1s steps(1) infinite}@keyframes b{50%{opacity:0}}"
+        css = (".t{animation:fade .6s ease both}@keyframes fade{from{opacity:0}}"
+               f".c{{animation:b 1.1s cubic-bezier(.65,0,.35,1) infinite;filter:drop-shadow(0 0 3px {col})}}"
+               "@keyframes b{0%,40%{opacity:1}55%,85%{opacity:.08}100%{opacity:1}}")
         body = (f'<text x="0" y="26" fill="{col}" font-size="20" font-weight="700">&gt;</text>'
                 f'<text class="t" x="22" y="26" fill="#e6edf3" font-size="20">{escape(cmd)}</text>'
-                f'<rect class="c" x="{26+n*12.1:.0f}" y="10" width="10" height="20" fill="{col}"/>')
+                f'<rect class="c" x="{30+n*12.05:.0f}" y="11" width="9" height="19" rx="1.5" fill="{col}"/>')
         write(f"title-{key}.svg", svg(w + 40, 40, body, css, cmd))
 
 

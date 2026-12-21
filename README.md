@@ -1,14 +1,15 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="Server boot log ending in: Syed Mawahid, DevOps Engineer, AI in production"/>
+<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SMAWAHID/SMAWAHID/main/assets/header-light.svg"/><img src="assets/header.svg" width="100%" alt="Server boot log ending in: Syed Mawahid, DevOps Engineer, AI in production"/></picture>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Syed_Mawahid-7df9ff?style=for-the-badge&logo=linkedin&labelColor=161b22)](https://www.linkedin.com/in/syed-mawahid-hussain-ab951b180/)
+[![Website](https://img.shields.io/badge/Website-mawahid.vercel.app-7df9ff?style=for-the-badge&labelColor=161b22)](https://mawahid.vercel.app)
 [![Muster](https://img.shields.io/badge/Muster-pre--deploy_checks-7df9ff?style=for-the-badge&labelColor=161b22)](https://muster.thebotss.com)
 [![Followers](https://img.shields.io/github/followers/SMAWAHID?style=for-the-badge&color=7df9ff&labelColor=161b22&logo=github&label=followers)](https://github.com/SMAWAHID?tab=followers)
 
 </div>
 
-<img src="assets/title-whoami.svg" height="40" alt="> whoami"/>
+<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SMAWAHID/SMAWAHID/main/assets/title-whoami-light.svg"/><img src="assets/title-whoami.svg" height="40" alt="> whoami"/></picture>
 
 ```ts
 const syed = {
@@ -20,31 +21,31 @@ const syed = {
 };
 ```
 
-<img src="assets/title-stack.svg" height="40" alt="> systemctl status stack"/>
+<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SMAWAHID/SMAWAHID/main/assets/title-stack-light.svg"/><img src="assets/title-stack.svg" height="40" alt="> systemctl status stack"/></picture>
 
-<img src="assets/stack.svg" width="100%" alt="Stack. Ops: Linux, Docker, Caddy, Nginx, pm2, GitHub Actions, AWS. Code: TypeScript, Python, Node.js, FastAPI, Next.js, React. Data and AI: PostgreSQL, DuckDB, Gemini, Claude, MCP."/>
+<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SMAWAHID/SMAWAHID/main/assets/stack-light.svg"/><img src="assets/stack.svg" width="100%" alt="Stack. Ops: Linux, Docker, Caddy, Nginx, pm2, GitHub Actions, AWS. Code: TypeScript, Python, Node.js, FastAPI, Next.js, React. Data and AI: PostgreSQL, DuckDB, Gemini, Claude, MCP."/></picture>
 
-<img src="assets/title-building.svg" height="40" alt="> now_building"/>
+<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SMAWAHID/SMAWAHID/main/assets/title-building-light.svg"/><img src="assets/title-building.svg" height="40" alt="> now_building"/></picture>
 
-<img src="assets/pipeline.svg" width="100%" alt="Now building: Muster, blast-guard, reboot-doctor, Roman Urdu benchmark"/>
+<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SMAWAHID/SMAWAHID/main/assets/pipeline-light.svg"/><img src="assets/pipeline.svg" width="100%" alt="Now building: Muster, blast-guard, reboot-doctor, Roman Urdu benchmark"/></picture>
 
-<img src="assets/title-projects.svg" height="40" alt="> ls ./projects"/>
+<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SMAWAHID/SMAWAHID/main/assets/title-projects-light.svg"/><img src="assets/title-projects.svg" height="40" alt="> ls ./projects"/></picture>
 
 <table>
 <tr>
-<td width="50%"><a href="https://muster.thebotss.com"><img src="assets/card-muster.svg" width="100%" alt="Muster: checks your real server before traffic moves"/></a></td>
-<td width="50%"><a href="https://github.com/SMAWAHID/blast-guard"><img src="assets/card-blast-guard.svg" width="100%" alt="blast-guard: stops coding agents running pm2 kill-class commands"/></a></td>
+<td width="50%"><a href="https://muster.thebotss.com"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SMAWAHID/SMAWAHID/main/assets/card-muster-light.svg"/><img src="assets/card-muster.svg" width="100%" alt="Muster: checks your real server before traffic moves"/></picture></a></td>
+<td width="50%"><a href="https://github.com/SMAWAHID/blast-guard"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SMAWAHID/SMAWAHID/main/assets/card-blast-guard-light.svg"/><img src="assets/card-blast-guard.svg" width="100%" alt="blast-guard: stops coding agents running pm2 kill-class commands"/></picture></a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/SMAWAHID/P2P-Swarm-CN"><img src="assets/card-p2p.svg" width="100%" alt="P2P swarm vs client-server on Mininet"/></a></td>
-<td><a href="https://adaptiq-preview.vercel.app"><img src="assets/card-adaptiq.svg" width="100%" alt="AdaptIQ: adaptive analytics UI for an HCI study"/></a></td>
+<td><a href="https://github.com/SMAWAHID/P2P-Swarm-CN"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SMAWAHID/SMAWAHID/main/assets/card-p2p-light.svg"/><img src="assets/card-p2p.svg" width="100%" alt="P2P swarm vs client-server on Mininet"/></picture></a></td>
+<td><a href="https://adaptiq-preview.vercel.app"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SMAWAHID/SMAWAHID/main/assets/card-adaptiq-light.svg"/><img src="assets/card-adaptiq.svg" width="100%" alt="AdaptIQ: adaptive analytics UI for an HCI study"/></picture></a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/SMAWAHID/Align-AI"><img src="assets/card-align.svg" width="100%" alt="Align-AI: semantic resume matcher"/></a></td>
-<td><a href="https://github.com/SMAWAHID/AI-Devops-Investigator"><img src="assets/card-investigator.svg" width="100%" alt="AI DevOps Investigator"/></a></td>
+<td><a href="https://github.com/SMAWAHID/Align-AI"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SMAWAHID/SMAWAHID/main/assets/card-align-light.svg"/><img src="assets/card-align.svg" width="100%" alt="Align-AI: semantic resume matcher"/></picture></a></td>
+<td><a href="https://github.com/SMAWAHID/AI-Devops-Investigator"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SMAWAHID/SMAWAHID/main/assets/card-investigator-light.svg"/><img src="assets/card-investigator.svg" width="100%" alt="AI DevOps Investigator"/></picture></a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/SMAWAHID/Swiftdrop"><img src="assets/card-swiftdrop.svg" width="100%" alt="SwiftDrop: last-mile logistics"/></a></td>
+<td><a href="https://github.com/SMAWAHID/Swiftdrop"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SMAWAHID/SMAWAHID/main/assets/card-swiftdrop-light.svg"/><img src="assets/card-swiftdrop.svg" width="100%" alt="SwiftDrop: last-mile logistics"/></picture></a></td>
 <td></td>
 </tr>
 </table>
@@ -81,7 +82,7 @@ The participant types a goal, an LLM picks which widgets answer it (never the nu
 - **SwiftDrop**: logistics platform on a 3NF PostgreSQL schema with PL/pgSQL triggers and `SELECT FOR UPDATE NOWAIT` locking. FastAPI · React
 </details>
 
-<img src="assets/title-til.svg" height="40" alt="> cat ~/til"/>
+<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SMAWAHID/SMAWAHID/main/assets/title-til-light.svg"/><img src="assets/title-til.svg" height="40" alt="> cat ~/til"/></picture>
 
 <!-- til starts -->
 - [`trap ... EXIT` in a pasted block fires at logout, not at the end of the block](https://github.com/SMAWAHID/til/blob/main/bash/trap-exit-fires-at-logout-in-ssh.md) <sub>2026-12-21</sub>
@@ -93,7 +94,7 @@ The participant types a goal, an LLM picks which widgets answer it (never the nu
 
 More in [SMAWAHID/til](https://github.com/SMAWAHID/til).
 
-<img src="assets/title-activity.svg" height="40" alt="> git log --graph"/>
+<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SMAWAHID/SMAWAHID/main/assets/title-activity-light.svg"/><img src="assets/title-activity.svg" height="40" alt="> git log --graph"/></picture>
 
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SMAWAHID/SMAWAHID/output/github-contribution-grid-snake-dark.svg"/>
@@ -101,8 +102,8 @@ More in [SMAWAHID/til](https://github.com/SMAWAHID/til).
 <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/SMAWAHID/SMAWAHID/output/github-contribution-grid-snake.svg"/>
 </picture>
 
-<img src="assets/title-contact.svg" height="40" alt="> ssh syed@connect"/>
+<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SMAWAHID/SMAWAHID/main/assets/title-contact-light.svg"/><img src="assets/title-contact.svg" height="40" alt="> ssh syed@connect"/></picture>
 
-Open to DevOps and AI infrastructure work, and to collaborators on the open-source tools. The fastest way to reach me is [LinkedIn](https://www.linkedin.com/in/syed-mawahid-hussain-ab951b180/).
+Open to DevOps and AI infrastructure work, and to collaborators on the open-source tools. More on [my website](https://mawahid.vercel.app). The fastest way to reach me is [LinkedIn](https://www.linkedin.com/in/syed-mawahid-hussain-ab951b180/).
 
-<img src="assets/footer.svg" width="100%" alt="exit. Connection closed. Thanks for reading."/>
+<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SMAWAHID/SMAWAHID/main/assets/footer-light.svg"/><img src="assets/footer.svg" width="100%" alt="exit. Connection closed. Thanks for reading."/></picture>
