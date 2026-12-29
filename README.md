@@ -85,9 +85,9 @@ The participant types a goal, an LLM picks which widgets answer it (never the nu
 <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SMAWAHID/SMAWAHID/main/assets/title-writing-light.svg"/><img src="assets/title-writing.svg" height="40" alt="> curl ~/writing/rss.xml"/></picture>
 
 <!-- writing starts -->
+- [2026: the year I stopped trusting green](https://mawahid.vercel.app/writing/2026-the-year-i-stopped-trusting-green) <sub>2026-12-29</sub>
 - [S3 Block Public Access: check it on the account, not the bucket](https://mawahid.vercel.app/writing/s3-block-public-access-check-it-on-the-account-not-the-bucket) <sub>2026-12-22</sub>
 - [Training on EC2 Spot: what the two-minute warning means for checkpoints](https://mawahid.vercel.app/writing/training-on-ec2-spot-what-the-two-minute-warning-means-for-checkpoints) <sub>2026-12-17</sub>
-- [False sharing: when two threads fight over variables they don't share](https://mawahid.vercel.app/writing/false-sharing-when-two-threads-fight-over-variables-they-dont-share) <sub>2026-12-15</sub>
 - <sub>[all writing →](https://mawahid.vercel.app/writing) · [RSS](https://mawahid.vercel.app/writing/rss.xml)</sub>
 <!-- writing ends -->
 
